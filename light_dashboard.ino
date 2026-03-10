@@ -21,6 +21,10 @@ void loop() {
       lightOn = false;
       applyLightState();
       Serial.println("LIGHT:OFF");
+    } else if (command == "LIGHT:TOGGLE") {
+      lightOn = !lightOn;
+      applyLightState();
+      Serial.println(lightOn ? "LIGHT:ON" : "LIGHT:OFF");
     } else if (command == "LIGHT:STATE") {
       Serial.println(lightOn ? "LIGHT:ON" : "LIGHT:OFF");
     }
