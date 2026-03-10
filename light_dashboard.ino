@@ -1,3 +1,6 @@
+// ALD-001: Arduino Light Dashboard Firmware
+// Serial protocol: LIGHT:ON, LIGHT:OFF, LIGHT:STATE
+
 const int LED_PIN = LED_BUILTIN;
 bool lightOn = false;
 
