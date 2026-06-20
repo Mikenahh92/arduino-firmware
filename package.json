@@ -1,0 +1,12 @@
+{
+  "name": "synw-004-migrations",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SYNW-004: Database Schema & Migrations — test runner",
+  "scripts": {
+    "test:db": "node scripts/run-migrations-pglite.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.2"
+  }
+}
